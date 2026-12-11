@@ -1,0 +1,9 @@
+prepend:
+  - type: socks5
+    name: Example SOCKS5
+    server: 192.0.2.10
+    port: 1080
+    username: REPLACE_WITH_USERNAME
+    password: REPLACE_WITH_PASSWORD
+append: []
+delete: []

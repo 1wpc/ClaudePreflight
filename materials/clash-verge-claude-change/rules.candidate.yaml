@@ -1,0 +1,7 @@
+prepend:
+- AND,((DOMAIN-SUFFIX,claude.ai),(NETWORK,UDP),(DST-PORT,443)),REJECT
+- AND,((DOMAIN-SUFFIX,claude.com),(NETWORK,UDP),(DST-PORT,443)),REJECT
+- AND,((DOMAIN-SUFFIX,anthropic.com),(NETWORK,UDP),(DST-PORT,443)),REJECT
+- AND,((DOMAIN-SUFFIX,claudeusercontent.com),(NETWORK,UDP),(DST-PORT,443)),REJECT
+append: []
+delete: []

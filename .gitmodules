@@ -1,0 +1,3 @@
+[submodule "materials/claude-guardian"]
+	path = materials/claude-guardian
+	url = https://github.com/Claude-Guardian/Claude-Guardian.git

@@ -1,0 +1,6 @@
+dns:
+  nameserver-policy:
+    +.claude.ai: https://1.1.1.1/dns-query#海外出口
+    +.claude.com: https://1.1.1.1/dns-query#海外出口
+    +.anthropic.com: https://1.1.1.1/dns-query#海外出口
+    +.claudeusercontent.com: https://1.1.1.1/dns-query#海外出口

@@ -1,0 +1,37 @@
+# SwiftPM、Xcode 和 macOS 构建产物
+.build/
+.swiftpm/
+DerivedData/
+dist/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.dmg
+*.pkg
+/releases/*.zip
+
+# 本地系统、编辑器与脚本缓存
+.DS_Store
+*.xcuserstate
+xcuserdata/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# 本机备份、凭据和测试快照，公开示例使用 .example 命名
+/materials/clash-guard/backup-path
+/materials/clash-guard/test-installer-flow.py
+/materials/clash-guard-reapply/this-backup
+/materials/clash-guard-reapply/reapply.sh
+/materials/clash-verge-claude-change/binding.json
+/materials/clash-verge-claude-change/merge.candidate.yaml
+/materials/clash-verge-claude-change/proxies.before.yaml
+/materials/clash-verge-claude-change/start-test-baseline.json
+
+# 本机开屏素材和 Anthropic 图标参考
+/ClaudeBoot-Original*.wav
+/app/Assets/AppIcon.png
+/materials/icon-reference/Claude.iconset/
+/releases/ClaudePreflight-AppIcon.png

@@ -1,0 +1,12 @@
+Claude娘 — original fan character and animation by metsh
+
+Source: https://github.com/sherconan/dsh-task-mascot/tree/9f9bbe12b93aa722937f7024889899ce19f3c7cd/assets/packs/claude
+Artwork terms: https://github.com/sherconan/dsh-task-mascot/blob/9f9bbe12b93aa722937f7024889899ce19f3c7cd/ART_LICENSE.md
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+This pack contains the waiting and search actions. The source videos were
+re-encoded as 320-pixel transparent WebP at 12 frames per second, and first frames
+were exported as PNG. The adapted artwork is licensed under CC BY-SA 4.0.
+
+Claude娘 is a fan character. Anthropic does not endorse this artwork.

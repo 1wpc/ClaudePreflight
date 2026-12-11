@@ -1,0 +1,19 @@
+{
+  "current": "REPLACE_WITH_PROFILE_ID",
+  "extensions": {
+    "merge": {
+      "file": "REPLACE_WITH_MERGE_FILE.yaml",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    "rules": {
+      "file": "REPLACE_WITH_RULES_FILE.yaml",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    "proxies": {
+      "file": "REPLACE_WITH_PROXIES_FILE.yaml",
+      "sha256": "REPLACE_WITH_SHA256",
+      "candidate_sha256": "REPLACE_WITH_CANDIDATE_SHA256",
+      "mode": 420
+    }
+  }
+}
