@@ -55,8 +55,9 @@ struct ClashSnapshot: Sendable {
     let rows: [CheckRow]
 
     private static let readConfig = """
-    config = YAML.safe_load(File.read(ARGV[0]), aliases: true) || {}
-    verge = File.file?(ARGV[1]) ? YAML.safe_load(File.read(ARGV[1]), aliases: true) : {}
+    # encoding: UTF-8
+    config = YAML.safe_load(File.read(ARGV[0], encoding: 'UTF-8'), aliases: true) || {}
+    verge = File.file?(ARGV[1]) ? YAML.safe_load(File.read(ARGV[1], encoding: 'UTF-8'), aliases: true) : {}
     dns = (config['dns'] || {}).select { |k,_| %w[enable ipv6 enhanced-mode nameserver nameserver-policy direct-nameserver proxy-server-nameserver].include?(k) }
     providers = (config['rule-providers'] || {}).select { |k,_| %w[guard-cn-direct guard-cn-cidr].include?(k) }
     residential = Array(config['proxies']).find { |p| p['type'] == 'socks5' && p['dialer-proxy'] == '跳板' }
